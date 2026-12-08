@@ -93,3 +93,13 @@ a[href="#design"] {
 .frontend.scaled {
   transform: scale(1.5); 
 }
+
+/* 2. &: Click → translate animatie (hint: translate) */
+.and {
+  background-color: rgb(228, 164, 179);
+  transition: transform 0.3s;
+}
+
+.and.moved {
+  transform: translate(10px);
+}

@@ -37,9 +37,17 @@ designLink.addEventListener('animationend', jumpHandler)
 // scaleLink.classList.toggle...
 
 // 1. Frontend: Click → scale animatie (hint: transform scale) 
-const knop = document.querySelector (".frontend");
+const frontend = document.querySelector (".frontend");
 
-knop.addEventListener("click", function () {
+frontend.addEventListener("click", function () {
 
-  knop.classList.toggle("scaled");
+  frontend.classList.toggle("scaled");
+});
+
+// 2. &: Click → translate animatie (hint: translate) //
+const and = document.querySelector (".and");
+
+and.addEventListener("click", function () {
+
+  and.classList.toggle("moved");
 });
