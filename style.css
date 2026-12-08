@@ -84,3 +84,12 @@ a[href="#design"] {
 
 
 /* Hieronder komen jouw animaties en stijlen */
+
+/* 1. Frontend: Click → scale animatie (hint: transform scale) */
+ .frontend {
+  background-color: skyblue;
+}
+
+.frontend.scaled {
+  transform: scale(1.5); 
+}
