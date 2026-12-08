@@ -126,3 +126,25 @@ a[href="#design"] {
   90%  { transform: translateY(0.5rem); }   
   100% { transform: translateX(0); } 
 }
+
+/* 5. Sprint 5: Focus → kleuren animatie */
+.sprint {
+  background-color: limegreen;
+}
+
+.sprint.colored {
+  animation: kleuren 6s;
+}
+
+@keyframes kleuren {
+  0%   { background-color: red }
+  17%  { background-color: orange; }
+  33%  { background-color: yellow; }
+  48% { background-color: green; }
+  60%   { background-color: blue; }
+  78%  { background-color: purple; }
+  100%  { background-color: pink; }
+}
+
+
+

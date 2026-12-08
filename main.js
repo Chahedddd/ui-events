@@ -44,7 +44,7 @@ frontend.addEventListener("click", function () {
   frontend.classList.toggle("scaled");
 });
 
-// 2. &: Click → translate animatie (hint: translate) //
+// 3. &: Click → translate animatie (hint: translate) //
 const and = document.querySelector (".and");
 
 and.addEventListener("click", function () {
@@ -52,7 +52,7 @@ and.addEventListener("click", function () {
   and.classList.toggle("moved");
 });
 
-// 3. Development: Double click → shake animatie //
+// 4. Development: Double click → shake animatie //
 const shake = document.querySelector(".development");
 
 shake.addEventListener("dblclick", function () {
@@ -61,4 +61,11 @@ shake.addEventListener("dblclick", function () {
 
 shake.addEventListener("animationend", function () {
   shake.classList.remove("shake");
+});
+
+// 5. Sprint 5: Focus → kleuren animatie //
+const sprint = document.querySelector(".sprint");
+
+sprint.addEventListener("focus", function () {
+  sprint.classList.toggle("colored");
 });
