@@ -51,3 +51,14 @@ and.addEventListener("click", function () {
 
   and.classList.toggle("moved");
 });
+
+// 3. Development: Double click → shake animatie //
+const shake = document.querySelector(".development");
+
+shake.addEventListener("dblclick", function () {
+  shake.classList.add("shake");
+});
+
+shake.addEventListener("animationend", function () {
+  shake.classList.remove("shake");
+});
